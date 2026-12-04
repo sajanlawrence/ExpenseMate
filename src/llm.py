@@ -70,9 +70,6 @@ def chat_with_llm(user_message: str, chat_history: List[Dict[str, str]]) -> str:
         if response.function_calls:
             tool_response_parts = []
             for fn_call in response.function_calls:
-                print("Tool requested:", fn_call.name)
-                print("Arguments:", dict(fn_call.args))
-
                 fn_name = fn_call.name
                 fn_args = dict(fn_call.args) if fn_call.args else {}
                 if fn_name in TOOL_MAP:
