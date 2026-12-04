@@ -1,3 +1,5 @@
+
+
 # ExpenseMate
 
 A lightweight, local-first personal expense tracker powered by **Google Gemini (`gemini-3.5-flash-lite`)**, **SQLite**, and **Gradio**. Log expenses in natural language, query spending totals, set category budgets, and monitor live category charts through a conversational interface.
@@ -56,3 +58,7 @@ Open the local URL displayed in your terminal (typically `http://127.0.0.1:7860`
 - *"Set my monthly Food budget to 8000"*
 - *"How much did I spend on Food this month?"*
 - *"Delete my last expense"*
+
+<img width="1401" height="701" alt="Screenshot 2026-12-04 at 5 03 33 PM" src="https://github.com/user-attachments/assets/6083e433-f854-4c1b-849e-fbf546717e0d" />
+<img width="1468" height="745" alt="Screenshot 2026-12-04 at 5 03 15 PM" src="https://github.com/user-attachments/assets/a8f83715-9fc0-4127-aaec-31f3badeeb61" />
+
