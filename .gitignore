@@ -1,0 +1,27 @@
+# Environment variables & secrets (NEVER commit your Gemini API key)
+.env
+.env.*
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Local SQLite database & user data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Gradio temporary files & OS artifacts
+.gradio/
+.DS_Store
+Thumbs.db
